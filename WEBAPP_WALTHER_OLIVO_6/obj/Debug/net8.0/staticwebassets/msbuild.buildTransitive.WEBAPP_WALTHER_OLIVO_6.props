@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\WEBAPP_WALTHER_OLIVO_6.props" />
+</Project>
