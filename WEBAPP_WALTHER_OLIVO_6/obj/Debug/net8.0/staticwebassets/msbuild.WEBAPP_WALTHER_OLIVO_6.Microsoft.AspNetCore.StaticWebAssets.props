@@ -48,8 +48,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>uexhsp4wb5</Fingerprint>
-      <Integrity>mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=</Integrity>
+      <Fingerprint>dql7d4ykt1</Fingerprint>
+      <Integrity>xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\cliente\index.js'))</OriginalItemSpec>

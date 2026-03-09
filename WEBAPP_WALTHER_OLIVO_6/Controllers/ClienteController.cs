@@ -40,13 +40,30 @@ namespace WEBAPP_WALTHER_OLIVO_6.Controllers
             return Ok(cliente);
         }
 
+        [HttpGet("api/cliente/{id}")]
+        public async Task<ActionResult<Cliente>> GetByIdentification(int id)
+        {
+            Cliente cliente = await _appDbContext.Cliente.FindAsync(id);
+            return Ok(cliente);
+        }
+
         [HttpPost("api/cliente")]
         public async Task<ActionResult<Cliente>> Add(Cliente cliente)
         {
-            if (cliente == null)
-                return BadRequest();
-            var resp = await _appDbContext.Cliente.AddAsync(cliente);
-            return Ok(cliente);
+            var accionParam = new SqlParameter("@Accion", "C");
+            var identificacion = new SqlParameter("@Identificacion", cliente.Identificacion);
+            var nombres = new SqlParameter("@Nombres", cliente.Nombres);
+            var apellidos = new SqlParameter("@Apellidos", cliente.Apellidos);
+            var correo = new SqlParameter("@Correo", cliente.Correo);
+            var telefono = new SqlParameter("@Telefono", cliente.Telefono);
+            //Cliente client = await _appDbContext.Database.SqlQueryRaw<Cliente>("EXEC ObtenerClientePorIdentificacion @Identificacion", identificacion).ToListAsync();
+
+            List<Cliente> clientes = new();
+            clientes = await _appDbContext.Database
+            .SqlQueryRaw<Cliente>("EXEC GestionarCliente @Accion, @Identificacion, @Nombres, @Apellidos, @Correo, @Telefono",
+                accionParam, identificacion, nombres, apellidos, correo, telefono)
+            .ToListAsync();
+            return Ok(clientes);
         }
     }
 }

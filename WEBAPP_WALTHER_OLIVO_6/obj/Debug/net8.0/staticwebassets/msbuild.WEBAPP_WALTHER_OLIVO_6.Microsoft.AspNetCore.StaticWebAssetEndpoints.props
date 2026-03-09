@@ -24,17 +24,17 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 09 Mar 2026 14:06:40 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/WEBAPP_WALTHER_OLIVO_6/js/cliente/index.dql7d4ykt1.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\cliente\index.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"dql7d4ykt1"},{"Name":"integrity","Value":"sha256-xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc="},{"Name":"label","Value":"_content/WEBAPP_WALTHER_OLIVO_6/js/cliente/index.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5012"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 09 Mar 2026 20:17:19 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/WEBAPP_WALTHER_OLIVO_6/js/cliente/index.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\cliente\index.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4583"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 09 Mar 2026 19:53:11 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/WEBAPP_WALTHER_OLIVO_6/js/cliente/index.uexhsp4wb5.js">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\cliente\index.js'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"uexhsp4wb5"},{"Name":"integrity","Value":"sha256-mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc="},{"Name":"label","Value":"_content/WEBAPP_WALTHER_OLIVO_6/js/cliente/index.js"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4583"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 09 Mar 2026 19:53:11 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5012"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 09 Mar 2026 20:17:19 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/WEBAPP_WALTHER_OLIVO_6/js/employees.3r8b2a0bt1.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\employees.js'))</AssetFile>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WEBAPP_WALTHER_OLIVO_6")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bba17368b57c8861f43eb59f04304fb9855f46c")]
 [assembly: System.Reflection.AssemblyProductAttribute("WEBAPP_WALTHER_OLIVO_6")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WEBAPP_WALTHER_OLIVO_6")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

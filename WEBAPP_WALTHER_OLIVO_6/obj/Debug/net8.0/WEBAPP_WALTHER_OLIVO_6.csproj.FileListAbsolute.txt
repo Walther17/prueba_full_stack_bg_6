@@ -138,3 +138,4 @@ C:\Users\ksabando\Documents\wolivo\WEBAPP_WALTHER_OLIVO_6\WEBAPP_WALTHER_OLIVO_6
 C:\Users\ksabando\Documents\wolivo\WEBAPP_WALTHER_OLIVO_6\WEBAPP_WALTHER_OLIVO_6\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\ksabando\Documents\wolivo\WEBAPP_WALTHER_OLIVO_6\WEBAPP_WALTHER_OLIVO_6\obj\Debug\net8.0\WEBAPP_WALTHER_OLIVO_6.csproj.AssemblyReference.cache
 C:\Users\ksabando\Documents\wolivo\WEBAPP_WALTHER_OLIVO_6\WEBAPP_WALTHER_OLIVO_6\obj\Debug\net8.0\WEBAPP_W.E143DCDF.Up2Date
+C:\Users\ksabando\Documents\wolivo\WEBAPP_WALTHER_OLIVO_6\WEBAPP_WALTHER_OLIVO_6\obj\Debug\net8.0\WEBAPP_WALTHER_OLIVO_6.sourcelink.json

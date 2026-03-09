@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "7QNVcVQWv5nB2sH9rxz4afdCtZ4/osOWE5vcQfVOZ0M=",
+  "Hash": "BWNjhsYKyWBGBbfKYR6FUNNMGrkK97Jux/7hJYxIVtU=",
   "Source": "WEBAPP_WALTHER_OLIVO_6",
   "BasePath": "_content/WEBAPP_WALTHER_OLIVO_6",
   "Mode": "Default",
@@ -115,8 +115,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "uexhsp4wb5",
-      "Integrity": "mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=",
+      "Fingerprint": "dql7d4ykt1",
+      "Integrity": "xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\cliente\\index.js"
@@ -1548,6 +1548,51 @@
       ]
     },
     {
+      "Route": "js/cliente/index.dql7d4ykt1.js",
+      "AssetFile": "C:\\Users\\ksabando\\Documents\\wolivo\\WEBAPP_WALTHER_OLIVO_6\\WEBAPP_WALTHER_OLIVO_6\\wwwroot\\js\\cliente\\index.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5012"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Mar 2026 20:17:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dql7d4ykt1"
+        },
+        {
+          "Name": "label",
+          "Value": "js/cliente/index.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc="
+        }
+      ]
+    },
+    {
       "Route": "js/cliente/index.js",
       "AssetFile": "C:\\Users\\ksabando\\Documents\\wolivo\\WEBAPP_WALTHER_OLIVO_6\\WEBAPP_WALTHER_OLIVO_6\\wwwroot\\js\\cliente\\index.js",
       "Selectors": [],
@@ -1558,7 +1603,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4583"
+          "Value": "5012"
         },
         {
           "Name": "Content-Type",
@@ -1566,11 +1611,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=\""
+          "Value": "\"xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 09 Mar 2026 19:53:11 GMT"
+          "Value": "Mon, 09 Mar 2026 20:17:19 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -1580,52 +1625,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc="
-        }
-      ]
-    },
-    {
-      "Route": "js/cliente/index.uexhsp4wb5.js",
-      "AssetFile": "C:\\Users\\ksabando\\Documents\\wolivo\\WEBAPP_WALTHER_OLIVO_6\\WEBAPP_WALTHER_OLIVO_6\\wwwroot\\js\\cliente\\index.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "4583"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 09 Mar 2026 19:53:11 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "uexhsp4wb5"
-        },
-        {
-          "Name": "label",
-          "Value": "js/cliente/index.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-mlx4xX10bxvfvACTsbpHq/kBCbxfkXRdMM2MZqUXsmc="
+          "Value": "sha256-xUabzC08f0o4cVA1RbAoEpZlCPXePS2qrsUchonIJOc="
         }
       ]
     },

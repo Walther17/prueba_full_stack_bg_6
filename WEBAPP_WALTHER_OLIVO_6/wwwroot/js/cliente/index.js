@@ -55,7 +55,7 @@
             data: data,
             success: function (resp) {
                 console.log("resp: ", resp)
-                renderInfo(resp)
+                loadInfo();
             },
             error: function (err) {
                 console.log("err: ", err)
